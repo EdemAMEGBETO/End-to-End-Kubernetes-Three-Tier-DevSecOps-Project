@@ -1,0 +1,6 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl   # optionnel, souvent on le commit lui
+*.tfstate
+*.tfstate.backup
+*.tfvars              # si contient des secrets.terraform/
